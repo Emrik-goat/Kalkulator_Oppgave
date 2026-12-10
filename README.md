@@ -1,0 +1,3 @@
+Det er filen kalt: Nivå_3.py som er den jeg har jobbet på. det er den du skal vurdere og se over.
+Jeg har gjort nivå tre. Jeg gjorde alle delene untatt å dele koden inn i funksjoner. Jeg forsto ikke helt hvordan jeg skulle gjøre det.
+Du starter kalkulatoren ved å skrive "Ja" når den spør om su vil starte. Etter det kommer du til menyen. Der kan du avslutte, regne ut eller se historikken. Skriver du "regn ut" i menyen så må du oppgi tall og regneart så regner den ut. Den lagrer dette svaret i historikken. Du kan se og fjerne historikken ved å skrive "historikk" i menyen.
