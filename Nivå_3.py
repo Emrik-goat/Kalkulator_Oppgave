@@ -18,7 +18,7 @@ if Start_Stopp_Kalkulator.lower() == "ja":
             continue
         if Regne_2 == True and meny.lower() == "regne ut":
             regne_med_forige = input("\nVil du bruke svaret i neste utregning (Ja/Nei)? \n")
-            if regne_med_forige.lower() != "ja" and regne_med_forige.lower() != "nei":
+            if regne_med_forige.lower() != "ja" and regne_med_forige.lower() != "nei": # Brukte KI til å vite at jeg måtte bruke "and" i stedet for "or".
                 print("\nIkke ja eller nei!")
                 continue
             
@@ -76,7 +76,7 @@ if Start_Stopp_Kalkulator.lower() == "ja":
         while meny.lower() == "historikk":
             print("\nHistorikk:\n")
             for regnestykke in historikk:
-                print(regnestykke)
+                print(regnestykke) # Brukte KI til å gi meg en bedre måte å vise historikken på i stedet for "print(historikk)."
             clear_historie = input("Vil du tilbake eller fjerne historikk (Tilbake/Fjern)? \n")
             if clear_historie.lower() == "tilbake":
                 break
